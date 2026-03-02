@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymConnect</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header_container">
+            <div class="logo_area">
+                <img src="IMG/icon_logo.png" alt="GymConnect Logo" class="logo">
+            </div>
+            <div class="menu">
+                <nav class="nav">
+                    <a href="#" class="nav_link">Feed</a>
+                    <a href="#" class="nav_link">Explorar</a>
+                    <a href="#" class="nav_link">Perfil</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+
+        <!-- POST DO USUÁRIO -->
+        <div class="post_user">
+            <div class="info_User">
+                <div class="img_User">
+                    <img src="IMG/icon_user.svg" alt="foto user">
+                </div>
+                <div class="user_info_text">
+                    <strong>KAUAN RAMOS</strong>
+                    <span class="username">@kauanramos</span>
+                </div>
+            </div>
+            <form action="" class="form_post">
+                <textarea name="textarea" placeholder="Conte como foi o treino de hoje!"></textarea>
+                <div class="icons_btn">
+                    <div class="icons">
+                        <button type="button" class="btn_form">
+                            <img src="IMG/iconimage.svg" alt="Adicionar imagem">
+                        </button>
+                        <button type="button" class="btn_form">
+                            <img src="IMG/iconcamera-video.svg" alt="Adicionar vídeo">
+                        </button>
+                    </div>
+                    <button type="submit" class="btn_submit_form">Publicar</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- POSTS ALEATÓRIOS -->
+        <div class="novo_post">
+            <div class="info_User">
+                <div class="img_User">
+                    <img src="IMG/icon_user.svg" alt="foto user">
+                </div>
+                <div class="user_info_text">
+                    <strong>JOÃO SILVA</strong>
+                    <span class="username">@joaosilva</span>
+                </div>
+            </div>
+            <p>Treino de pernas finalizado! Pernas doloridas, mas sensação incrível 💪</p>
+            <div class="post_actions">
+                <button class="btn_like">
+                    Curtir (<span class="like_count">0</span>)
+                </button>
+                <button class="btn_comentario">
+                    Comentar (<span class="comment_count">0</span>)
+                </button>
+            </div>
+            <div class="comentarios_posts">
+                <input type="text" class="comment_input" placeholder="Escreva um comentário...">
+                <button class="btn_add_comentario">Publicar Comentário</button>
+                <ul class="comment_list"></ul>
+            </div>
+        </div>
+
+        <div class="novo_post">
+            <div class="info_User">
+                <div class="img_User">
+                    <img src="IMG/icon_user.svg" alt="foto user">
+                </div>
+                <div class="user_info_text">
+                    <strong>MARIA LOPES</strong>
+                    <span class="username">@marialopes</span>
+                </div>
+            </div>
+            <p>Cardio finalizado! Queimar calorias nunca foi tão divertido 🏃‍♀️🔥</p>
+            <div class="post_actions">
+                <button class="btn_like">
+                    Curtir (<span class="like_count">0</span>)
+                </button>
+                <button class="btn_comentario">
+                    Comentar (<span class="comment_count">0</span>)
+                </button>
+            </div>
+            <div class="comentarios_posts">
+                <input type="text" class="comment_input" placeholder="Escreva um comentário...">
+                <button class="btn_add_comentario">Publicar Comentário</button>
+                <ul class="comment_list"></ul>
+            </div>
+        </div>
+
+        <div class="novo_post">
+            <div class="info_User">
+                <div class="img_User">
+                    <img src="IMG/icon_user.svg" alt="foto user">
+                </div>
+                <div class="user_info_text">
+                    <strong>CARLOS MENDES</strong>
+                    <span class="username">@carlosmendes</span>
+                </div>
+            </div>
+            <p>Treino de peito concluído! Mais perto do shape dos sonhos 💥💪</p>
+            <div class="post_actions">
+                <button class="btn_like">
+                    Curtir (<span class="like_count">0</span>)
+                </button>
+                <button class="btn_comentario">
+                    Comentar (<span class="comment_count">0</span>)
+                </button>
+            </div>
+            <div class="comentarios_posts">
+                <input type="text" class="comment_input" placeholder="Escreva um comentário...">
+                <button class="btn_add_comentario">Publicar Comentário</button>
+                <ul class="comment_list"></ul>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="rodape">
+        <div class="rodape_container">
+            <div class="rodape_logo">
+                <img src="IMG/icon_logo.png" alt="Logo GymConnect">
+                <p>© 2026 GymConnect. Todos os direitos reservados.</p>
+            </div>
+            <div class="rodape_links">
+                <a href="#">Sobre nós</a>
+                <a href="#">Contato</a>
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+
+</html>
